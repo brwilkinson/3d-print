@@ -13,15 +13,15 @@ A home for the bike lights mount design files.
 
 ### Complete mount
 
-![Complete rear-rack light mount](images/complete-mount-wide.png)
+<img src="images/complete-mount-wide.png" alt="Complete rear-rack light mount" width="50%">
 
 ### GoPro rack mounting plates
 
-![Rack mount back plate](images/rackmount-backplate-gopro.png)
+<img src="images/rackmount-backplate-gopro.png" alt="Rack mount back plate" width="50%">
 
-![Rack mount front plate](images/rackmount-frontplate-gopro.png)
+<img src="images/rackmount-frontplate-gopro.png" alt="Rack mount front plate" width="50%">
 
-![Rack mount front plate STL preview](images/rackmount-frontplate-gopro-stl.png)
+<img src="images/rackmount-frontplate-gopro-stl.png" alt="Rack mount front plate STL preview" width="50%">
 
 ## Files
 
