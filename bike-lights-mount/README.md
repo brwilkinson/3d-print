@@ -9,6 +9,12 @@ A home for the bike lights mount design files.
 - **50 mm bolt-on brackets**
   These attach directly to the rack’s rear plate using the two holes. Many lights—such as Planet Bike’s Blinky and Superflash series—use this standard.
 
+## Files
+
+- `stl/` - printable mesh files
+- `scad/` - OpenSCAD source files
+- `images/` - project images
+
 ## Images
 
 ### Complete mount
@@ -22,9 +28,3 @@ A home for the bike lights mount design files.
 <img src="images/rackmount-frontplate-gopro.png" alt="Rack mount front plate" width="50%">
 
 <img src="images/rackmount-frontplate-gopro-stl.png" alt="Rack mount front plate STL preview" width="50%">
-
-## Files
-
-- `stl/` - printable mesh files
-- `scad/` - OpenSCAD source files
-- `images/` - project images
